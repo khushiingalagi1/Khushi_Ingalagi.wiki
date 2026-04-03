@@ -1,4 +1,4 @@
-## About Me
+## My information
 
 Hello, my name is **Khushi Ingalagi**, and I am a first-year engineering student specializing in **Automation and Robotics** at **KLE Technological University, Hubballi, Karnataka**.
 
